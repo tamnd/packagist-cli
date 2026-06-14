@@ -1,0 +1,10 @@
+title       = "packagist"
+baseURL     = "https://packagist-cli.tamnd.com/"
+description = "A command line for packagist."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/packagist-cli"
